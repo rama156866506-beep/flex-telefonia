@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FLEX - Venta y Servicio Técnico</title>
+</head>
+<body>
+
+<h1>FLEX</h1>
+<p>Venta y Servicio Técnico de Celulares</p>
+<p>📍 Mar del Plata</p>
+
+<a href="https://wa.me/5492236866506">Consultar por WhatsApp</a>
+
+</body>
+</html>
